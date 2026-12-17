@@ -13,6 +13,7 @@ project-root/
 │   │   └──CDHIT_files/ #processed cdhit
 │   ├──TR_alignment_queries.csv # file used as input to direct code to generate ortholog fasta files
 │   ├──{TR}_interactive_alignment.html # interactive alignment produced by alignment run for given TR
+│   ├── PWMplots/ #.png produced from plotting position weight matrices
 │   ├──{TR}PSSM-node_{node}_{coord1}to{coord2}.csv # saved PWM
 ├── src/ # code used create ortholog fasta files from 
 ├── Candida_albicans_SC5314_A22_current_default.max.gtf
