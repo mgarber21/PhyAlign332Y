@@ -32,7 +32,7 @@ conda env create -f /path/to/YGDB_environment.yml
 ```
 
 ## How it works
-Run the code within Extract_Yeast_Genomes_Database.ipynb jupyter notebook  to extract the genomes database from FigShare into your working directory.
+Run the code within Extract_Yeast_Genomes_Database.ipynb jupyter notebook  to extract the genomes database from FigShare (10.6084/m9.figshare.5854692) into your working directory.
 
 After exctracting the database, run the functions in protein_alignment.ipynb.
 Run the code within this notebook to generate a cache of ortholog tables and fasta files for orthologs proteins of interest in your working directory.
@@ -47,7 +47,7 @@ notebook used to generate a yeast genomes database
 ```
 notebook with functions used to make alignment files
 ```
-├── protein_alignment.ipynb # 
+├── protein_alignment.ipynb
 ```
 ## Data source
 
