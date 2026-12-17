@@ -50,6 +50,21 @@ notebook with functions used to make alignment files
 ```
 ├── protein_alignment.ipynb
 ```
+
+## Example Data
+Example data provided for TRs: Met4, Matalpha2, Pho4, and Gcn4 (see protein_alignment/ folder for results)
+```
+├── protein_alignment/
+│   ├── database_files/
+│   │   └──gene_fastas/ #raw fasta files
+│   │   └──ALN_fastas/  #processed reference (.rafa) and full (.afa) alignments
+│   │   └──CDHIT_files/ #processed cdhit
+│   ├──TR_alignment_queries.csv # file used as input to direct code to generate ortholog fasta files
+│   ├──{TR}_interactive_alignment.html # interactive alignment produced by alignment run for given TR
+│   ├── PWMplots/ #.png produced from plotting position weight matrices
+│   ├──{TR}PSSM-node_{node}_{coord1}to{coord2}.csv # saved PWM
+```
+
 ## Data source
 
 The 332-species time-calibrated tree is from Shen *et al.* (2018), *Cell* 175:1533–1545,
