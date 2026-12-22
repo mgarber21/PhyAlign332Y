@@ -103,7 +103,7 @@ Example data provided for TRs: Met4, Matalpha2, Pho4, and Gcn4 (see protein_alig
 │   ├── PWMplots/ #.png produced from plotting position weight matrices
 │   ├──{TR}PSSM-node_{node}_{coord1}to{coord2}.csv # saved PWM
 ```
-### the database directory path/to/your/database will have the following subdirectories once you run the code
+### once the code has run the database directory (path/to/your/database) will have added the following subdirectories:
 ```
 ├──orthologous_pep # peptide fasta files
 │   ├── gene_fastas/ #  peptide fasta files organized by gene orthologs
