@@ -69,7 +69,7 @@ mkdir path/to/your/database
 ├── Extract_Yeast_Genomes_Database.ipynb
 ```
 
-## Once complete, the database should have the following directories:
+## Once complete, the database should have the following directories and files:
 ```
 ├── 0_332yeast_genomes/
 │   ├──332_genome_annotations/
