@@ -8,13 +8,13 @@ Align orthologs in a phylogentic database
 project-root/
 ├── protein_alignment/
 │   ├── database_files/
-│   │   └──gene_fastas/ #raw fasta files
-│   │   └──ALN_fastas/  #processed reference (.rafa) and full (.afa) alignments
-│   │   └──CDHIT_files/ #processed cdhit
-│   ├──TR_alignment_queries.csv # file used as input to direct code to generate ortholog fasta files
-│   ├──{TR}_interactive_alignment.html # interactive alignment produced by alignment run for given TR
+│   │   └── gene_fastas/ #raw fasta files
+│   │   └── ALN_fastas/  #processed reference (.rafa) and full (.afa) alignments
+│   │   └── CDHIT_files/ #processed cdhit
+│   ├── TR_alignment_queries.csv # file used as input to direct code to generate ortholog fasta files
+│   ├── {TR}_interactive_alignment.html # interactive alignment produced by alignment run for given TR
 │   ├── PWMplots/ #.png produced from plotting position weight matrices
-│   ├──{TR}PSSM-node_{node}_{coord1}to{coord2}.csv # saved PWM
+│   ├── {TR}PSSM-node_{node}_{coord1}to{coord2}.csv # saved PWM
 ├── src/ # code used create ortholog fasta files from 
 ├── Candida_albicans_SC5314_A22_current_default.max.gtf
 ├── Extract_Yeast_Genomes_Database.ipynb # notebook used to generate a yeast genomes database
@@ -60,7 +60,7 @@ mkdir path/to/your/database
  ```
    ├── 0_332yeast_genomes.zip 2.7 GB
    ├── 4_orthomcl_output.zip 610.43 MB
-   ├──data_in_Figure2.zip 202.84 MB
+   ├── data_in_Figure2.zip 202.84 MB
   ```
 
 3. Run code from Extract data notebook to open the zip files and orient the database
@@ -72,18 +72,18 @@ mkdir path/to/your/database
 ```
 ├── 0_332yeast_genomes/
 │   ├──332_genome_annotations/
-│   │   ├──cds/  # fasta files with ranamed genes and 
-│   │   ├──gtf/  # annotation files with ranamed genes and 
-│   │   ├──gtf_OGidx/  # annotation files with renamed genes and orthoMCL links
-│   │   ├──pep/ # fasta files with ranamed genes and 
-│   ├──332_genome_assemblies/ # genome assembly files
-│   ├──343taxa_speicies-name_clade-name_color-code_file_locs_sorted_OG.txt # updated metadata file
-│   ├──343taxa_speicies-name_clade-name_color-code_file_locs_sorted.txt
-│   ├──343taxa_speicies-name_clade-name_color-code_file_locs.txt
-│   ├──343taxa_speicies-name_clade-name_color-code.txt
-│   ├──orthomcl_output/ # all ortholog data 
+│   │   └── cds/  # fasta files with ranamed genes and 
+│   │   └── gtf/  # annotation files with ranamed genes and 
+│   │   └── gtf_OGidx/  # annotation files with renamed genes and orthoMCL links
+│   │   └── pep/ # fasta files with ranamed genes and 
+│   ├── 332_genome_assemblies/ # genome assembly files
+│   ├── 343taxa_speicies-name_clade-name_color-code_file_locs_sorted_OG.txt # updated metadata file
+│   ├── 343taxa_speicies-name_clade-name_color-code_file_locs_sorted.txt
+│   ├── 343taxa_speicies-name_clade-name_color-code_file_locs.txt
+│   ├── 343taxa_speicies-name_clade-name_color-code.txt
+│   ├── orthomcl_output/ # all ortholog data 
 ├── data_in_Figure2/ # dir with time calibrated tree and metadata
-│   ├──332_2408OGs_time-calibrated_phylogeny_species-names_updated.newick 
+│   ├── 332_2408OGs_time-calibrated_phylogeny_species-names_updated.newick 
 
 ```
 
@@ -92,9 +92,9 @@ mkdir path/to/your/database
 
 ### once the code has run the database directory (path/to/your/database) will have added the following subdirectories:
 ```
-├──orthologous_pep # peptide fasta files
+├── orthologous_pep # peptide fasta files
 │   ├── gene_fastas/ #  peptide fasta files organized by gene orthologs
-├──orthologous_tables # tables of orthologs
+├── orthologous_tables # tables of orthologs
 ```
 
 ## Example Data
@@ -102,13 +102,13 @@ Example data provided in this repo for TRs: Met4, Matalpha2, Pho4, and Gcn4 (see
 ```
 ├── protein_alignment/
 │   ├── database_files/
-│   │   └──gene_fastas/ #raw fasta files
-│   │   └──ALN_fastas/  #processed reference (.rafa) and full (.afa) alignments
-│   │   └──CDHIT_files/ #processed cdhit
-│   ├──TR_alignment_queries.csv # file used as input to direct code to generate ortholog fasta files
-│   ├──{TR}_interactive_alignment.html # interactive alignment produced by alignment run for given TR
+│   │   └── gene_fastas/ #raw fasta files
+│   │   └── ALN_fastas/  #processed reference (.rafa) and full (.afa) alignments
+│   │   └── CDHIT_files/ #processed cdhit
+│   ├── TR_alignment_queries.csv # file used as input to direct code to generate ortholog fasta files
+│   ├── {TR}_interactive_alignment.html # interactive alignment produced by alignment run for given TR
 │   ├── PWMplots/ #.png produced from plotting position weight matrices
-│   ├──{TR}PSSM-node_{node}_{coord1}to{coord2}.csv # saved PWM
+│   ├── {TR}PSSM-node_{node}_{coord1}to{coord2}.csv # saved PWM
 ```
 
 
