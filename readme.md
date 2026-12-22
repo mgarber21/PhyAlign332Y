@@ -80,12 +80,13 @@ mkdir path/to/your/database
 ```
 
 ## Once complete, the database should have the following directories and files:
+Files/directories in <span style="color: #70a3e0;">Blue</span> are generated with this code
 ```
 ├── 0_332yeast_genomes/
 │   ├──332_genome_annotations/
 │   │   └── cds/  # fasta files with ranamed genes and 
 │   │   └── gtf/  # annotation files with ranamed genes and 
-│   │   └── gtf_OGidx/  # annotation files with renamed genes and orthoMCL links
+│   │   └── <span style="color: #70a3e0;">gtf_OGidx/</span>  # annotation files with renamed genes and orthoMCL links
 │   │   └── pep/ # fasta files with ranamed genes and 
 │   ├── 332_genome_assemblies/ # genome assembly files
 │   ├── 343taxa_speicies-name_clade-name_color-code_file_locs_sorted_OG.txt # updated metadata file
