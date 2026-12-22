@@ -54,7 +54,7 @@ notebook with functions used to make alignment files
 Steps:
 1. Create a directory for the genomes database:
 ```bash
-mkdir path/to/yout/database
+mkdir path/to/your/database
 ```
 2. upload data from figshare to the database directory path/to/your/database
  ```
