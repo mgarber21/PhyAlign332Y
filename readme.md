@@ -27,6 +27,7 @@ project-root/
 ## Installation
 
 Install the YGDB_environment.yml file as a conda environment to run all relevant code and notebooks
+(note this could take over an hour to solve)
 
 ```bash
 conda env create -n PhyAln332Y -f /path/to/YGDB_environment.yml
