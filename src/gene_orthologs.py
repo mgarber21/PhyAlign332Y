@@ -18,6 +18,19 @@ YGDB_path = "/data/YGDB"
 os.path.isdir(YGDB_path)
 
 
+# make all relevant directories for storing ortholog data
+os.makedirs(os.path.join(YGDB_path, "orthologous_tables"), exist_ok=True)
+os.makedirs(os.path.join(YGDB_path, "orthologous_pep"), exist_ok=True)
+os.makedirs(os.path.join(YGDB_path, "orthologous_cds"), exist_ok=True)
+os.makedirs(os.path.join(YGDB_path, "orthologous_upstreams"), exist_ok=True)
+
+# make all relevant subdirectories for storing ortholog data
+for fasta_type in ["clade_fastas","gene_fastas"]:
+    os.makedirs(os.path.join(YGDB_path, "orthologous_pep",fasta_type), exist_ok=True)
+    os.makedirs(os.path.join(YGDB_path, "orthologous_cds",fasta_type), exist_ok=True)
+    os.makedirs(os.path.join(YGDB_path, "orthologous_upstreams",fasta_type), exist_ok=True)
+
+
 TaxaFile = os.path.join(YGDB_path,
                         "0_332yeast_genomes",
                         "343taxa_speicies-name_clade-name_color-code_file_locs_sorted_OG.txt")
@@ -28,8 +41,6 @@ Taxa["species_idx"] = Taxa["species_idx"].map(str)
 genomes_path = os.path.join(YGDB_path,"0_332yeast_genomes")
 orthoMCLFile = os.path.join(genomes_path, "orthomcl_output", "orthomcl_clusters.txt")
 df_orthoMCL = pd.read_csv(orthoMCLFile, sep = ":", header = None, names = ["OG", "OGidx"])
-
-CAlb_annotations  = pd.read_csv(os.path.join(YGDB_path, "Calbicans_genes.tsv"), sep = "\t")
 
 
 
