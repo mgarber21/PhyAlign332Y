@@ -62,18 +62,13 @@ mkdir path/to/yout/database
    ├── 4_orthomcl_output.zip 610.43 MB
    ├──data_in_Figure2.zip 202.84 MB
   ```
-3. Don't forget to move the C. albicans and S. cereviciae files provided here into path/to/your/database
-```
-├── Candida_albicans_SC5314_A22_current_default.max.gtf
-├── Saccharomyces_cerevisiae_S288C.max.gtf
-```
 
-4. Run code from Extract data notebook to open the zip files and orient the database
+3. Run code from Extract data notebook to open the zip files and orient the database
 ```
 ├── Extract_Yeast_Genomes_Database.ipynb
 ```
 
-## The database should have the following directories when it is done:
+## Once complete, the database should have the following directories:
 ```
 ├── 0_332yeast_genomes/
 │   ├──332_genome_annotations/
