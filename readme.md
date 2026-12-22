@@ -40,6 +40,9 @@ Only need to download the following zip files from figshare:
   ├── 0_332yeast_genomes.zip 2.7 GB
   ├── 4_orthomcl_output.zip 610.43 MB
   ├── data_in_Figure2.zip 202.84 MB
+  ├── 343taxa_speicies-name_clade-name_color-code.txt 59.46 kB
+
+
 ```
 
 After exctracting the database, run the functions in protein_alignment.ipynb.
@@ -68,6 +71,7 @@ mkdir path/to/your/database
    ├── 0_332yeast_genomes.zip 2.7 GB
    ├── 4_orthomcl_output.zip 610.43 MB
    ├── data_in_Figure2.zip 202.84 MB
+   ├── 343taxa_speicies-name_clade-name_color-code.txt 59.46 kB
   ```
 
 3. Run code from Extract data notebook to open the zip files and configure the database
@@ -91,6 +95,10 @@ mkdir path/to/your/database
 │   ├── orthomcl_output/ # all ortholog data 
 ├── data_in_Figure2/ # dir with time calibrated tree
 │   ├── 332_2408OGs_time-calibrated_phylogeny_species-names_updated.newick 
+├── 0_332yeast_genomes.zip # original upload
+├── 4_orthomcl_output.zip # original upload
+├── data_in_Figure2.zip # original upload
+├── 343taxa_speicies-name_clade-name_color-code.txt # original upload
 
 ```
 
