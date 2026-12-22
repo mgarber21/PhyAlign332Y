@@ -83,7 +83,7 @@ mkdir path/to/your/database
 │   ├── 343taxa_speicies-name_clade-name_color-code_file_locs.txt
 │   ├── 343taxa_speicies-name_clade-name_color-code.txt
 │   ├── orthomcl_output/ # all ortholog data 
-├── data_in_Figure2/ # dir with time calibrated tree and metadata
+├── data_in_Figure2/ # dir with time calibrated tree
 │   ├── 332_2408OGs_time-calibrated_phylogeny_species-names_updated.newick 
 
 ```
