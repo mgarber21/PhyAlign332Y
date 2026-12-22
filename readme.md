@@ -62,7 +62,7 @@ mkdir path/to/yout/database
    ├── 4_orthomcl_output.zip 610.43 MB
    ├──data_in_Figure2.zip 202.84 MB
   ```
-3. Don't forget to ,ove the C. albicans and S. cereviciae files provided here into path/to/your/database
+3. Don't forget to move the C. albicans and S. cereviciae files provided here into path/to/your/database
 ```
 ├── Candida_albicans_SC5314_A22_current_default.max.gtf
 ├── Saccharomyces_cerevisiae_S288C.max.gtf
