@@ -64,7 +64,7 @@ mkdir path/to/your/database
    ├── data_in_Figure2.zip 202.84 MB
   ```
 
-3. Run code from Extract data notebook to open the zip files and orient the database
+3. Run code from Extract data notebook to open the zip files and configure the database
 ```
 ├── Extract_Yeast_Genomes_Database.ipynb
 ```
